@@ -17,40 +17,6 @@
 # MATH- WORKSHEET.md
 
 
-## Formulas (Perimeter and Area)
-
-**Perimeter** (boundary length, in cm, m)
-- Triangle: P = side 1 + side 2 + side 3
-- Rectangle: P = 2 × length + 2 × breadth, or P = 2 × (l + b)
-- Square: P = 4 × side
-- Missing side of a triangle: third side = perimeter − sum of the other two sides
-- Side of a square: side = perimeter ÷ 4
-
-**Area** (surface covered, in sq. cm, sq. m, sq. km)
-- Rectangle: A = length × breadth, or A = l × b
-- Square: A = side × side, or A = s × s
-- Length of a rectangle: l = A ÷ b
-- Breadth of a rectangle: b = A ÷ l
-- Composite figure: split it into rectangles, then add: Area = Area of A + Area of B + Area of C
-
-**Story sum formulas**
-- Fencing, lace or a walk around a shape = perimeter
-- Tiling, mowing, levelling or painting = area
-- Total cost = area × rate per sq. m
-- Number of tiles = area of the floor ÷ area of one tile
-
-**Counting squares**
-- 2 half squares = 1 full square
-- More than half a square = count as 1 square
-- Less than half a square = do not count it
-- Area = whole squares + half squares ÷ 2
-
-**Quick tips**
-- Length and breadth must be in the same unit.
-- Area is always written in square units.
-- Same perimeter can give different areas.
-- Same area can give different perimeters.
-
 
 ## Important Concepts: Perimeter and Area
 
